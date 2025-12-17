@@ -1,0 +1,147 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+    width: 90%;
+    max-width: 1100px;
+    background: #e0e0e0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* HEADER */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.header input{
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+}
+
+.menu-icon{
+    background: #6b7f1a;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* TABLA */
+.table{
+    border: 1px solid #999;
+}
+
+.table-header{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    background: #d6d6d6;
+    font-weight: bold;
+}
+
+.row{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #999;
+}
+
+/* AVATAR */
+.avatar{
+    width: 40px;
+    height: 40px;
+    background: #777;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar span{
+    font-size: 20px;
+    color: #222;
+}
+
+/* SWITCH */
+.switch{
+    width: 45px;
+    height: 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.switch::after{
+    content: "";
+    width: 18px;
+    height: 18px;
+    background: #ccc;
+    border-radius: 50%;
+    position: absolute;
+    top: 1px;
+}
+
+.green{
+    background: #7a8f1d;
+}
+
+.green::after{
+    right: 1px;
+}
+
+.red{
+    background: #7a1d1d;
+}
+
+.red::after{
+    left: 1px;
+}
+
+/* ICONOS */
+.icons{
+    font-size: 18px;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.back{
+    background: #000;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.add{
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+}

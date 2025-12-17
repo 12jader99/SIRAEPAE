@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIRAE Dashboard</title>
+    <link rel="stylesheet" href="jhon2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-bg-effect"></div>
+            <div class="sidebar-content">
+                <div class="logo-section">
+                    <img src="SIRAE.png" alt="Logo" class="logo-img">
+                    <h2 class="logo-text">SIRAE</h2>
+                </div>
+                <nav class="side-nav">
+                    <a href="#" class="nav-item"><i class="fas fa-user-circle"></i> Administrador</a>
+                    <a href="#" class="nav-item active"><i class="fas fa-th-list"></i> dashboard</a>
+                    <a href="#" class="nav-item"><i class="fas fa-users"></i> usuarios</a>
+                    <a href="#" class="nav-item"><i class="fas fa-shopping-basket"></i> Productos</a>
+                    <a href="#" class="nav-item"><i class="fas fa-bell"></i> notificaciones</a>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="menu-btn">☰</button>
+            </header>
+
+            <div class="page-content">
+                <div class="tab-menu">
+                    <div class="tab-item">resumen</div>
+                    <div class="tab-item">gestion de roles</div>
+                    <div class="tab-item">manipuladoras</div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-text">
+                            <p>Manipuladoras activas</p>
+                            <span class="stat-number">4</span>
+                        </div>
+                        <i class="fas fa-users stat-icon"></i>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-text">
+                            <p>profesores registrados</p>
+                            <span class="stat-number">4</span>
+                        </div>
+                        <i class="fas fa-user-cog stat-icon"></i>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-text">
+                            <p>Total se usuarios sistema</p>
+                            <span class="stat-number">5</span>
+                        </div>
+                        <i class="fas fa-file-alt stat-icon"></i>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+                    <div class="card-large">
+                        <h3>Actividad reciente</h3>
+                        <div class="list-item">
+                            <span class="dot light-grey"></span>
+                            <div class="list-content">
+                                <p>Nueva manipuladora asignada: Ana Garcia</p>
+                                <small>Hace 2 horas</small>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <span class="dot light-blue"></span>
+                            <div class="list-content">
+                                <p>Profe registrado: Luiz Martinez</p>
+                                <small>Hace 4 horas</small>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <span class="dot red"></span>
+                            <div class="list-content">
+                                <p>turno de manipuladora actualizada</p>
+                                <small>Hace 6 horas</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-small">
+                        <h3>Tareas pendientes</h3>
+                        <div class="list-item simple">
+                            <div class="list-content">
+                                <p>Revisar asignaciones semanales</p>
+                                <small>vence mañana</small>
+                            </div>
+                        </div>
+                        <div class="list-item simple">
+                            <div class="list-content">
+                                <p>revizar turno de manipuladoras</p>
+                                <small>vence en 3 dias</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <button class="btn-back-global">←</button>
+
+</body>
+</html>
